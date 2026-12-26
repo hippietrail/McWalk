@@ -1,4 +1,4 @@
-# McWalk
+![McWalk: APFS Firmlink-Aware Directory Walking for Rust](assets/banner.jpg)
 
 A Rust crate that provides firmlink-aware directory walking for macOS by wrapping Swift's `FileManager` APIs.
 
